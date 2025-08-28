@@ -1,0 +1,47 @@
+.productList__title {
+  margin: 20px;
+  text-align: center;
+}
+
+.productList__filter-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.productList__filter {
+  margin: 20px;
+}
+
+.productList__filter-text {
+  font-size: 20px;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+.productList__select {
+  padding: 10px;
+  margin-right: 20px;
+}
+
+/* ----------------------------------------------------------------------------------- */
+
+@media only screen and (max-width: 550px) {
+  .productList__title {
+    text-align: center;
+  }
+
+  .productList__filter {
+    margin: 0px 10px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .productList__filter-text {
+    margin-right: 0;
+  }
+
+  .productList__select {
+    margin: 7px 4px;
+    padding: 5px;
+  }
+}
